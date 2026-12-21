@@ -210,7 +210,7 @@ From the Open items in `STANDARDS_OVERRIDES.md`, plus what has not been tried on
 4. The title card now reads "Tiny Tailwind" in Fredoka in place of "TINY TAILWIND" in capitals, as the graphics branch built it.
 5. The zoom punch follows Screen shake and Reduce motion. Hit stop stays on with Reduce motion, since it holds the picture still and does not move it.
 6. A line in the graphics branch's browser test hid the find hint screenshot behind a comment. Fixed.
-7. The two graphics branches in the page repo (`staging/graphics-phase1` and `staging/graphics-phase2`) stay until BC says to delete them.
+7. The two graphics branches in the page repo (`staging/graphics-phase1` and `staging/graphics-phase2`) were deleted on 2026-12-20 (BC). Their work shipped in v0.3.8. A backup bundle is in `branch-backups-2026-12-20` beside the repos on BC's PC.
 8. The Game Shelf picture and the game page screenshots are new, since the look changed.
 9. The browser test still expected version 0.3.6 on the title card. It now reads the version from `main.gd`, so it never goes stale again.
 10. Standards 2026-11-16a landed during this release. The look check (G7.11) made no contact sheets: the game has no approved reference art yet (G8.6 is an open item). The screenshots of every area were viewed instead. The style block and reference pictures wait for the next art step, with BC's yes on the block.
