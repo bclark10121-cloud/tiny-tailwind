@@ -78,7 +78,7 @@ Asked 2026-11-15. The release each one lands in is shown in the roadmap.
 11. New ship add-ons.
 12. New paint colors for ships.
 37. Spec sheets for more art, like the Swallow glider ship spec: one for each enemy, boss, new ship and ship add-on. Each holds reference views, colors, size, markers and a hitbox. Asked 2026-11-15. Each sheet lands in the release that adds that art.
-40. Done in v0.9.0. A new theme so the game stops looking like Minishoot' Adventures: an undersea dragon palace from Chinese myth (worked up as "Dragon King's Sea", BC 2026-11-16: likes the idea, not that name). Asked 2026-11-16. Not placed in the roadmap yet. BC picks when.
+40. Done in v0.9.0. A new theme so the game gets a look of its own: an undersea dragon palace from Chinese myth (worked up as "Dragon King's Sea", BC 2026-11-16: likes the idea, not that name). Asked 2026-11-16. Not placed in the roadmap yet. BC picks when.
     - World: under an eastern sea. Coral palaces, sunken temples, jade caves and kelp forests hung with red lanterns. The meadow, Echo Hollow and Thornkeep become a reef, a sea cave and a sunken palace or temple. Walls become coral and rock. Rifts become trenches.
     - Currents take the place of wind. Swimming with one gives a speed burst.
     - Enemies keep their behaviors and get mythic sea looks: lionfish spirits, a turtle general, a crab guardian, a clam that breathes mirages and more.
@@ -165,7 +165,7 @@ From the Open items in `STANDARDS_OVERRIDES.md`, plus what has not been tried on
 
 ## Decisions from BC
 
-- 2026-11-15: a new game in the style of Minishoot' Adventures, in Godot, on the shared standards, with an override file for the shooter parts.
+- 2026-11-15: a new twin-stick adventure shooter, in Godot, on the shared standards, with an override file for the shooter parts.
 - 2026-11-15: use best judgment for the MVP release.
 - 2026-11-15: one biome only for the first versions, until the gameplay is good. The meadow keeps its cave and boss.
 - 2026-11-15: add the game to The Game Shelf with every update, in the same format as the other games.
@@ -244,7 +244,7 @@ From the Open items in `STANDARDS_OVERRIDES.md`, plus what has not been tried on
 
 ## Judgment calls made for v0.1.0 (BC can change any)
 
-- Name: Tiny Tailwind, chosen by BC on 2026-11-15 after seeing the overlap notes (a space shooter called Tailwind: Prologue exists, and the name sits near Tiny Titans Football).
+- Name: Tiny Tailwind, chosen by BC on 2026-11-15 after seeing the overlap notes (another space shooter has a similar name, and the name sits near Tiny Titans Football).
 - Look: 2D, drawn in code. The ship became sprites from a 3D model in v0.3.1 (BC's ask), and the Manta in v0.3.2.
 - Signing: the real key from `game-signing`.
 - Overrides 3 to 7 in `STANDARDS_OVERRIDES.md`.
