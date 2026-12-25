@@ -35,7 +35,7 @@ Manta Quest: The Lost Pearl (Tiny Tailwind until v0.9.0) is an original game. Th
 
 ## Tools
 
-- Godot Engine 4.6. https://godotengine.org (MIT licence)
+- Godot Engine 4.7. https://godotengine.org (MIT licence)
 
 ## Fonts (v0.3.8)
 
