@@ -61,7 +61,6 @@ Research by six agents on 2026-11-15. BC's choices: stay 2D, a clean toy render 
 - Small things from the v0.10.0 review: Records left open past midnight shows yesterday's goals until it opens again, the picked Records row has no visible mark and ranks past 10 have no new look.
 - BC's check of v0.8.0: how each weapon and the charged shot feel, the Charge and Swap touch buttons, the score line.
 - BC's check of v0.9.0: the new look on his phone (can he spot every foe and shot?), the story, the name.
-- Game Shelf card picture: still Echo Grotto from v0.9.0. BC picks a new gameplay picture from three options (G2.7).
 - Graphics Phase 3 and 4 wait for BC to pick them.
 
 ## Asked for by BC, not built yet
